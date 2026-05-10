@@ -1,26 +1,25 @@
 <?php
-// 1. productos en PHP con id, nombre, descripción y precio
 $productos = [
     [
         "id" => 1,
         "nombre" => "Scooter Eléctrico Zombike",
         "descripcion" => "Motor de 500W, batería de litio de alta duración, ideal para la ciudad.",
         "precio" => 450.00,
-        "imagen" => "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=300&q=80" // Imagen de prueba
+        "imagen" => "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=300&q=80"
     ],
     [
         "id" => 2,
         "nombre" => "Batería Litio 48V",
         "descripcion" => "Batería de repuesto de alto rendimiento para scooters eléctricos.",
         "precio" => 180.00,
-        "imagen" => "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?w=300&q=80" // Imagen de prueba
+        "imagen" => "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?w=300&q=80"
     ],
     [
         "id" => 3,
         "nombre" => "Controlador Universal Aima",
         "descripcion" => "Controlador de 350W-500W compatible con múltiples marcas de motocicletas.",
         "precio" => 45.00,
-        "imagen" => "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=300&q=80" // Imagen de prueba
+        "imagen" => "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=300&q=80"
     ]
 ];
 ?>
@@ -32,7 +31,6 @@ $productos = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tienda de Repuestos - Práctica 3</title>
     <style>
-        /* Estilos*/
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f4f6f9;
@@ -56,7 +54,6 @@ $productos = [
                 grid-template-columns: 1fr;
             }
         }
-        /* Grid de Productos */
         .productos-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -111,7 +108,6 @@ $productos = [
         .btn-agregar:hover {
             background-color: #2980b9;
         }
-        /* Carrito */
         .carrito-seccion {
             background: #fff;
             padding: 20px;
@@ -158,7 +154,7 @@ $productos = [
                             Agregar al carrito
                         </button>
                     </div>
-                <?php endofeach; ?>
+                <?php endforeach; ?>
             </div>
         </main>
 
@@ -174,11 +170,9 @@ $productos = [
     </div>
 
     <script>
-        // Arreglo temporal en memoria para almacenar los artículos agregados
         let carrito = [];
 
         function agregarAlCarrito(id, nombre, precio) {
-            // Verificar si el producto ya está en el carrito
             const itemExistente = carrito.find(item => item.id === id);
 
             if (itemExistente) {
